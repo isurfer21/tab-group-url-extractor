@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    width: 360px;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #f4f4f4;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 25px;
+    margin-right: 10px;
+}
+
+.title {
+    font-size: 0.75rem;
+    font-weight: bold;
+    color: #333;
+}
+
+article {
+    padding: 10px;
+}
+
+select,
+button {
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+li {
+    padding: 5px 0;
+    word-break: break-all;
+}
+
+.error {
+    color: red;
+}
+
+.success {
+    color: green;
+}
